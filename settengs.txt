@@ -1,0 +1,2 @@
+/help -> yordam sorash 
+/start -> boshlash
